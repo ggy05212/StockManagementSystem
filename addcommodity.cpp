@@ -52,7 +52,6 @@ void AddCommodity::on_pushButton_Add_clicked()
 
     if(ui->lineEdit_Id->text().isEmpty())
     {
-        // 字符转换我们前面已经讲过啦，这个大家自己去完成，不会再和我沟通就可以。
         QMessageBox::critical(this,"Tips","新增商品编号不能为空，请重新输入？");
         ui->lineEdit_Id->setFocus();
 
